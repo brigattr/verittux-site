@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verittux Software</title>
+<meta name="claude:search" content="Site institucional da Verittux Software, em português. Apresenta a empresa, a família de plataformas de gestão corporativa e o contato. A abertura traz uma conferência interativa entre extrato e razão contábil. Visual em azul petróleo, branco e verde esmeralda.">
+<meta name="description" content="Clareza, controle e confiança para a gestão corporativa. Plataformas que confrontam cada número com a sua origem.">
+<meta name="theme-color" content="#0B4F6C">
+<meta property="og:title" content="Verittux Software">
+<meta property="og:description" content="Clareza, controle e confiança para a gestão corporativa.">
+<meta property="og:image" content="https://www.verittux.com.br/assets/og.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;src:url(assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--petroleo:#0B4F6C;--petroleo2:#0f5b7b;--esmeralda:#10B981;--grafite:#1A1A1A;--gelo:#F8FAFC;--linha:#DCE3E9;--texto:#3b4650;--erro:#B42318}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--texto);font:400 17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2{font-weight:700;letter-spacing:-.032em;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,52px);color:var(--petroleo)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--esmeralda);outline-offset:3px;border-radius:4px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--petroleo);color:#fff;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:#083d54}
+.btn.claro{background:#fff;color:var(--petroleo)}.btn.claro:hover{background:#dfeaf0}
+
+.topo{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha)}
+.topo .w{display:flex;align-items:center;gap:32px;height:72px}
+.topo img{width:140px;display:block}
+.topo nav{display:flex;gap:28px;margin-left:auto}
+.topo nav a{text-decoration:none;font-size:16px;font-weight:500;padding:10px 0}.topo nav a:hover{color:var(--petroleo);text-decoration:underline;text-underline-offset:6px}
+
+.abre{background:var(--petroleo);color:#fff;position:relative;overflow:clip}
+.facetas{position:absolute;inset:0;width:100%;height:100%}
+.abre .w{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:64px;align-items:center;padding-block:88px 96px}
+h1{font-size:clamp(40px,5.4vw,70px);line-height:1.02}
+.abre .lead{font-size:19px;color:#dcebf2;margin:26px 0 34px;max-width:33em}
+
+.conf{background:#fff;color:var(--grafite);border-radius:12px;padding:26px 28px 24px}
+.conf header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.conf h2{font-size:20px;letter-spacing:-.01em;line-height:1.3;font-weight:600}
+.selo{display:flex;flex:none;align-items:center;gap:8px;font-size:14px;font-weight:600;white-space:nowrap;color:var(--erro)}
+.ok .selo{color:#067a55}
+.selo svg,.l svg,.par svg{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.selo svg,.l svg{width:20px;height:20px;flex:none}
+.l{display:grid;grid-template-columns:minmax(0,1fr) 104px 116px 22px;gap:12px;align-items:center;border-top:1px solid var(--linha);min-height:56px;font-variant-numeric:tabular-nums;font-size:16px}
+.l>b,.l>span:nth-child(2){text-align:right}
+.l>b{font-weight:500}
+.cab{min-height:36px;border:0;font-size:14px;color:#5a6670}
+.cab span{text-align:right}.cab span:first-child{text-align:left}
+.l input{width:100%;height:44px;border:1px solid #b9c6cf;border-radius:8px;padding:0 10px;text-align:right;font:inherit;color:inherit;background:#fff}
+.l.dif input{border:2px solid var(--erro);color:var(--erro);font-weight:600}
+.tot{font-weight:600;border-top:2px solid var(--grafite)}.tot>b{font-weight:600}.tot>b:nth-child(3){padding-right:11px}
+.laudo{display:flex;gap:18px;align-items:center;justify-content:space-between;background:#fdf1ef;border-radius:8px;padding:14px 16px;margin-top:10px;min-height:78px;font-size:15px;line-height:1.45}
+.ok .laudo{background:#e7f8f1}
+.laudo button{min-height:44px;padding:0 16px;font-size:15px;flex:none}
+.nota{font-size:13px;color:#5a6670;margin-top:12px}
+.ok .marca{animation:entra .45s cubic-bezier(.2,.9,.3,1)}
+@keyframes entra{from{transform:scale(.3);opacity:0}}
+
+section{padding-block:112px}
+.tres .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
+.tres dl>div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:30px 0;border-top:1px solid var(--linha)}
+.tres dl>div:first-child{border:0;padding-top:6px}
+.tres dt{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.2;color:var(--petroleo)}
+.tres dd{font-size:18px}
+
+.fam{background:var(--gelo)}
+.fam .intro{max-width:40em;margin:22px 0 52px;font-size:18px}
+.pl{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:36px;align-items:center;padding:30px 0;border-top:1px solid #cfd8df}
+.pl:last-of-type{border-bottom:1px solid #cfd8df}
+.pl h3{display:flex;align-items:center;gap:16px;font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--petroleo);line-height:1.2}
+.pl h3 img{width:34px;flex:none}
+.pl p{font-size:18px;color:var(--grafite)}
+.par{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:10px;font-size:15px;font-weight:500;text-align:center;line-height:1.3}
+.par span{background:#fff;border:1px solid #cfd8df;border-radius:8px;padding:12px 8px;min-height:64px;display:grid;place-items:center}
+.par svg{width:24px;height:24px}
+.previa{margin-top:26px;font-size:15px;color:#5a6670}
+
+.base{background:var(--grafite);color:#d5d9dc}
+.base h2{color:#fff;max-width:15em}
+.v{position:relative;height:470px;margin-top:56px}
+.v>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.v li{position:absolute;width:23%}
+.v h3{color:#fff;font-size:24px;font-weight:600;letter-spacing:-.02em;margin-bottom:6px}
+.v p{font-size:16px}
+.v li:nth-child(1){left:11.5%;top:0}.v li:nth-child(2){left:18%;top:62%;width:25%}
+.v li:nth-child(3){left:67%;top:44%}.v li:nth-child(4){left:75%;top:0;width:22%}
+
+.emp .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}
+.emp .txt p{font-size:19px;margin-top:24px;max-width:34em}
+.emp address{font-style:normal;margin-top:32px;font-size:16px}
+.emp ul{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden}
+.emp li{padding:30px 28px;background:var(--gelo)}
+.emp li:nth-child(1){background:var(--petroleo);color:#dcebf2}.emp li:nth-child(4){background:#e7f8f1}
+.emp h3{font-size:22px;letter-spacing:-.02em;color:var(--petroleo);margin-bottom:8px}.emp li:nth-child(1) h3{color:#fff}
+.emp li p{font-size:16px}
+
+.fale{background:var(--esmeralda);color:var(--grafite)}
+.fale .w{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:end}
+.fale h2{color:var(--grafite);font-size:clamp(38px,6vw,76px);line-height:1}
+.fale p{font-size:19px;margin-bottom:26px}
+.fale .btn{background:var(--grafite)}.fale .btn:hover{background:#000}
+.fale :focus-visible{outline-color:var(--grafite)}
+
+.pe{background:var(--petroleo);color:#dcebf2;padding-block:52px;font-size:15px}
+.pe .w{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.pe img{width:150px;display:block}.pe a{display:inline-block;padding:10px 0}
+
+@media(max-width:960px){
+ section{padding-block:76px}
+ .abre .w,.tres .w,.emp .w,.fale .w{grid-template-columns:minmax(0,1fr);gap:44px}
+ .abre .w{padding-block:56px 60px}
+ .topo nav{display:none}.topo .btn{margin-left:auto}
+ .pl{grid-template-columns:minmax(0,1fr);gap:16px}.par{max-width:440px}
+ .v{height:auto}.v>svg{display:none}
+ .v li{position:static;width:auto!important;padding:20px 0 20px 30px;border-left:2px solid var(--esmeralda)}
+}
+@media(max-width:560px){
+ .topo .btn{padding:0 16px;font-size:15px}.topo img{width:124px}
+ .conf{padding:20px 16px;margin-inline:-6px}
+ .l{grid-template-columns:minmax(0,1fr) 124px 20px;gap:4px 12px;padding:10px 0}
+ .l>span:first-child{grid-column:1/-1}.l>b:nth-child(2){text-align:left}
+ .cab{display:none}
+ .l:not(.tot)>b:nth-child(2)::before{content:"Extrato ";color:#5a6670;font-weight:400;font-size:14px}
+ .laudo{flex-direction:column;align-items:stretch}
+ .tres dl>div{grid-template-columns:minmax(0,1fr);gap:8px}
+ .emp ul{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="w">
+  <a href="#inicio" aria-label="Verittux, início"><img src="assets/logo.svg" alt="Verittux" width="140" height="32"></a>
+  <nav aria-label="Principal"><a href="#plataformas">Plataformas</a><a href="#base">Como funciona</a><a href="#empresa">Empresa</a></nav>
+  <a class="btn" href="#contato">Falar com a Verittux</a>
+</div></div>
+
+<main id="inicio">
+<div class="abre">
+  <svg class="facetas" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#0f5b7b" d="M330-120 850 772 1150 247H1375L850 1072Z"/><path fill="#0d6478" d="M1150 247H1375V22Z"/></svg>
+  <div class="w">
+    <div>
+      <h1>O número só vale depois de conferido.</h1>
+      <p class="lead">A Verittux desenvolve plataformas de gestão corporativa que confrontam cada valor com a sua origem, para que a decisão parta de um dado comprovado.</p>
+      <a class="btn claro" href="#plataformas">Conhecer as plataformas</a>
+    </div>
+    <div class="conf" id="conf">
+      <header><h2>Conferência de novembro</h2><div class="selo" id="selo" role="status"></div></header>
+      <div class="l cab"><span>Lançamento</span><span>Extrato</span><span>Razão</span></div>
+      <div id="linhas"></div>
+      <div class="l tot"><span>Total</span><b id="te"></b><b id="tr"></b></div>
+      <div class="laudo"><p id="laudo" aria-live="polite"></p><button class="btn" id="acao" type="button"></button></div>
+      <p class="nota">Exemplo com dados fictícios. Altere os valores do razão e veja a conferência reagir.</p>
+    </div>
+  </div>
+</div>
+
+<section class="tres"><div class="w">
+  <h2>Clareza, controle e confiança para a gestão corporativa</h2>
+  <dl>
+    <div><dt>Clareza</dt><dd>O total abre até o documento que o originou. Quem lê o relatório entende de onde veio cada valor.</dd></div>
+    <div><dt>Controle</dt><dd>Toda alteração tem autor, data e motivo. A regra fica no sistema, e não na memória de quem fecha o mês.</dd></div>
+    <div><dt>Confiança</dt><dd>A divergência aparece antes da reunião, enquanto ainda há tempo de corrigir a causa.</dd></div>
+  </dl>
+</div></section>
+
+<section class="fam" id="plataformas"><div class="w">
+  <h2>Uma família de plataformas, um só princípio</h2>
+  <p class="intro">Cada segmento tem a sua pergunta crítica. Cada plataforma Verittux existe para responder a uma delas, confrontando duas fontes que precisam dizer a mesma coisa.</p>
+  <!-- PORTFÓLIO SUGERIDO: confirmar nomes, escopo e estágio antes de publicar. Cada <article> é uma plataforma. -->
+  <article class="pl"><h3><img src="assets/simbolo.svg" alt="">Verittux Controladoria</h3><p>O resultado do mês corresponde ao que foi planejado?</p><div class="par"><span>Orçado</span><svg><use href="#igual"/></svg><span>Realizado</span></div></article>
+  <article class="pl"><h3><img src="assets/simbolo.svg" alt="">Verittux Contábil</h3><p>O que compõe o saldo desta conta?</p><div class="par"><span>Saldo</span><svg><use href="#igual"/></svg><span>Composição</span></div></article>
+  <article class="pl"><h3><img src="assets/simbolo.svg" alt="">Verittux Fiscal</h3><p>O imposto apurado corresponde às notas emitidas e recebidas?</p><div class="par"><span>Apuração</span><svg><use href="#igual"/></svg><span>Documento fiscal</span></div></article>
+  <article class="pl"><h3><img src="assets/simbolo.svg" alt="">Verittux Governança</h3><p>Quem aprovou tinha alçada para aprovar?</p><div class="par"><span>Aprovação</span><svg><use href="#igual"/></svg><span>Alçada</span></div></article>
+  <article class="pl"><h3><img src="assets/simbolo.svg" alt="">Verittux Condomínios</h3><p>A prestação de contas fecha com o banco?</p><div class="par"><span>Prestação de contas</span><svg><use href="#igual"/></svg><span>Extrato</span></div></article>
+  <p class="previa">Prévia: portfólio sugerido, a confirmar antes da publicação.</p>
+</div></section>
+
+<section class="base" id="base"><div class="w">
+  <h2>O mesmo caminho em todas as plataformas</h2>
+  <div class="v">
+    <svg viewBox="0 0 1240 470" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" aria-hidden="true"><path stroke="#fff" d="M440 14 640 445 800 170" vector-effect="non-scaling-stroke"/><path stroke="#10B981" d="M800 170 890 14" vector-effect="non-scaling-stroke"/></svg>
+    <ol>
+      <li><h3>Origem</h3><p>O dado entra ligado ao documento ou ao sistema de onde saiu.</p></li>
+      <li><h3>Conferência</h3><p>As duas fontes são confrontadas e a diferença é apontada.</p></li>
+      <li><h3>Aprovação</h3><p>O responsável decide, dentro da sua alçada.</p></li>
+      <li><h3>Registro</h3><p>A decisão fica gravada e pode ser auditada.</p></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="emp" id="empresa"><div class="w">
+  <div class="txt"><h2>Software feito por quem precisa fechar o número</h2>
+    <p>A Verittux nasceu da rotina de controladoria e contabilidade, em que um valor sem origem não serve para decidir. Levamos essa exigência para o software.</p>
+    <address><strong>Verittux Software Ltda</strong><br>Alameda Ezequiel Mantoanelli, 375, Itaici<br>Indaiatuba, SP, 13340-350</address></div>
+  <ul>
+    <li><h3>Verdade</h3><p>Exatidão e autenticidade em cada interação.</p></li>
+    <li><h3>Confiabilidade</h3><p>Comportamento consistente em todos os sistemas.</p></li>
+    <li><h3>Precisão</h3><p>Método rigoroso de validação e controle.</p></li>
+    <li><h3>Tecnologia</h3><p>Engenharia moderna a serviço da gestão.</p></li>
+  </ul>
+</div></section>
+
+<section class="fale" id="contato"><div class="w">
+  <h2>Qual número não fecha na sua empresa?</h2>
+  <div><p>Conte qual conferência ainda depende de planilha. A conversa começa por ela.</p>
+  <a class="btn" href="https://ig.me/m/verittux">Enviar mensagem no Instagram</a></div>
+</div></section>
+</main>
+
+<footer class="pe"><div class="w">
+  <img src="assets/logo-branco.svg" alt="Verittux" width="150" height="34">
+  <span>© 2026 Verittux Software Ltda</span>
+  <a href="https://www.instagram.com/verittux/">Instagram @verittux</a>
+</div></footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="sim" viewBox="0 0 24 24"><path stroke="#067a55" stroke-width="3" d="m5 13 5 5L20 6"/></symbol>
+  <symbol id="nao" viewBox="0 0 24 24"><path stroke="#B42318" stroke-width="3" d="M6 6 18 18M18 6 6 18"/></symbol>
+  <symbol id="igual" viewBox="0 0 24 24"><path stroke="#0B4F6C" d="M5 9H19M5 15H19"/></symbol>
+</svg>
+<script>
+{
+const dados=[['Fornecedor, NF 4812',1845000,1845000],['Folha de pagamento',9231047,9231047],['Energia elétrica',728490,728490],['Recebimento de cliente',4160000,4106000]]
+const $=id=>document.getElementById(id), fmt=c=>(c/100).toLocaleString('pt-BR',{minimumFractionDigits:2})
+const ler=t=>{const s=t.replace(/[^\d,.-]/g,'').replace(/\./g,'').replace(',','.');return s===''||isNaN(s)?null:Math.round(s*100)}
+const ic=n=>`<svg class="marca" aria-hidden="true"><use href="#${n}"/></svg>`
+$('linhas').innerHTML=dados.map(([n,e,r],i)=>`<div class="l"><span>${n}</span><b>${fmt(e)}</b><input id="r${i}" inputmode="decimal" autocomplete="off" aria-label="Razão: ${n}" value="${fmt(r)}"><i></i></div>`).join('')
+const linhas=[...$('linhas').children], ordem=n=>[...String(n)].sort().join('')
+let alvo=null
+function conferir(){
+  let te=0,tr=0,difs=[]
+  dados.forEach(([n,e],i)=>{
+    const r=ler($('r'+i).value), ok=r===e
+    te+=e; tr+=r||0
+    if(!ok)difs.push({i,n,e,r})
+    linhas[i].classList.toggle('dif',!ok)
+    const m=ok?'sim':'nao'
+    if(linhas[i].dataset.m!==m){linhas[i].dataset.m=m;linhas[i].lastElementChild.innerHTML=ic(m)}
+  })
+  $('te').textContent=fmt(te);$('tr').textContent=fmt(tr)
+  const ok=!difs.length, c=$('conf')
+  c.classList.toggle('ok',ok)
+  $('selo').innerHTML=ok?ic('sim')+'Conferido':ic('nao')+(difs.length>1?difs.length+' divergências':'1 divergência')
+  const d=difs[0]; alvo=d
+  $('laudo').textContent=ok?'As duas fontes dizem a mesma coisa. O número pode seguir para o relatório.'
+    :d.r===null?`${d.n}: valor não informado no razão.`
+    :`${d.n}: diferença de R$ ${fmt(Math.abs(d.e-d.r))}. `+(ordem(d.e)===ordem(d.r)?'Mesmos algarismos em outra ordem: provável inversão de dígitos.':'O razão não corresponde ao extrato.')
+  $('acao').textContent=ok?'Refazer exemplo':'Corrigir razão'
+}
+$('linhas').addEventListener('input',conferir)
+$('linhas').addEventListener('change',e=>{const v=ler(e.target.value);if(v!==null)e.target.value=fmt(v);conferir()})
+$('acao').addEventListener('click',()=>{
+  if(alvo)$('r'+alvo.i).value=fmt(alvo.e); else dados.forEach((d,i)=>$('r'+i).value=fmt(d[2]))
+  conferir()
+})
+conferir()
+}
+</script>
+</body>
+</html>
