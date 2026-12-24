@@ -1,5 +1,7 @@
 # Site da Verittux
 
+**Sócios: comecem por [AVALIACAO.md](AVALIACAO.md)**, com as telas, os posts e o que precisa ser decidido.
+
 Site institucional estático, sem build: basta servir a raiz do repositório.
 
 - `index.html`: site
